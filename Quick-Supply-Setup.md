@@ -9,9 +9,8 @@ If you are a Gumroad creator, you can use Supply with Jekyll to display products
 [Templates Supply](https://templates.supply)
 
 
-![](https://gum.co/supply/images/templates/jekyll/Supply-temp.png)
+![](https://supply.templates.supply/images/templates/jekyll/Supply-temp.png)
 
-{% include gumroad-overlay.html id="supply" %}
 
 Find more [templates, themes, and Jekyll tutorials](https://jekyllrb.com/resources/).
 
