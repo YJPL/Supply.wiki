@@ -2,14 +2,14 @@
 Supply is an e-commerce template for [Jekyll](https://jekyllrb.com/) + [Gumroad](https://gumroad.com), designed with [Tachyons CSS](https://github.com/tachyons-css/tachyons) by [alternatyves](https://alternatyves.com/).
 If you are a Gumroad creator, you can use Supply with Jekyll to display products within your site or blog.
 
-[Supply Code on GitHub](https://github.com/YJPL/Supply/){: .btn .btn-outline--secondary }
+[Supply Code on GitHub](https://github.com/YJPL/Supply/)
 
-[Demo Site with documentation](/){: .btn .btn-outline--info }
+[Demo Site with documentation](/)
 
-[Templates Supply](https://templates.supply){: .btn .btn-outline--success }
+[Templates Supply](https://templates.supply)
 
 
-<a href="https://gum.co/supply" class="no-underline pv2 grow db"><img class="w-100" src="/images/templates/jekyll/Supply-temp.png"></a>
+![](https://gum.co/supply/images/templates/jekyll/Supply-temp.png)
 
 {% include gumroad-overlay.html id="supply" %}
 
@@ -132,16 +132,14 @@ Write something like:
 {% include gumroad-overlay.html id="supply" %}{% endraw %}
 ```
 
-to get a product display like this:
+to get a product display like this with an overlay link to your Gumroad product
 
-<a href="https://gum.co/supply" class="no-underline pv2 grow db"><img class="w-100" src="/images/screenshot.png"></a>
+![](https://gum.co/supply/images/screenshot.png)
 
-{% include gumroad-overlay.html id="supply" %}
 
 ## Open-source
 
 
-[Get Supply](https://github.com/YJPL/Supply/archive/master.zip){: .btn .btn-outline--secondary }
+[Get Supply](https://github.com/YJPL/Supply/archive/master.zip)
 
-Please use and contribute to [Supply on GitHub](https://github.com/YJPL/Supply/){: .b .blue .hover-light-blue}
-{: .notice}
+Please use and contribute to [Supply on GitHub](https://github.com/YJPL/Supply/)
