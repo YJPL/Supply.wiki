@@ -131,9 +131,9 @@ Write something like:
 {% include gumroad-overlay.html id="supply" %}{% endraw %}
 ```
 
-to get a product display like this with an overlay link to your Gumroad product
+to get a product display with an overlay link to your Gumroad product
 
-![](https://gum.co/supply/images/screenshot.png)
+![](https://supply.templates.supply/images/screenshot.png)
 
 
 ## Open-source
